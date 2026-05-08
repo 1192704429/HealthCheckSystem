@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.clock.api.dao.RecordsDao">
+
+    <select id="findList" parameterType="com.clock.api.dto.RecordsDTO" resultType="com.clock.api.dto.RecordsDTO">
+        select
+        records.*,
+        users.name,
+        users.avatar,
+        users.phone
+        from records records
+        left join users users on records.user_id = users.id
+        <where>
+            <if test="id != null and id != ''">and records.id = #{id}</if>
+            <if test="userId != null and userId != ''">and records.user_id = #{userId}</if>
+            <if test="temperature != null and temperature != ''">and records.temperature = #{temperature}</if>
+            <if test="info != null and info != ''">and records.info = #{info}</if>
+            <if test="danger != null and danger != ''">and records.danger = #{danger}</if>
+            <if test="img != null and img != ''">and records.img = #{img}</if>
+            <if test="createTime != null and createTime != ''">and records.create_time = #{createTime}</if>
+            <if test="dayTime != null and dayTime != ''">and records.day_time  like concat('%',#{dayTime},'%')</if>
+            <if test="name != null and name != ''">and users.name like concat('%',#{name},'%')</if>
+            <if test="avatar != null and avatar != ''">and users.avatar = #{avatar}</if>
+            <if test="phone != null and phone != ''">and users.phone like concat('%',#{phone},'%')</if>
+        </where>
+        order by records.create_time desc
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.clock.api.dto.RecordsDTO" resultType="java.lang.Integer">
+        select count(*) from records records
+        left join users users on records.user_id = users.id
+        <where>
+            <if test="id != null and id != ''">and records.id = #{id}</if>
+            <if test="userId != null and userId != ''">and records.user_id = #{userId}</if>
+            <if test="temperature != null and temperature != ''">and records.temperature = #{temperature}</if>
+            <if test="info != null and info != ''">and records.info = #{info}</if>
+            <if test="danger != null and danger != ''">and records.danger = #{danger}</if>
+            <if test="img != null and img != ''">and records.img = #{img}</if>
+            <if test="createTime != null and createTime != ''">and records.create_time = #{createTime}</if>
+            <if test="dayTime != null and dayTime != ''">and records.day_time = #{dayTime}</if>
+            <if test="name != null and name != ''">and users.name like concat('%',#{name},'%')</if>
+            <if test="avatar != null and avatar != ''">and users.avatar = #{avatar}</if>
+            <if test="phone != null and phone != ''">and users.phone like concat('%',#{phone},'%')</if>
+        </where>
+    </select>
+
+</mapper>

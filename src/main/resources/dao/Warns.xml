@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.clock.api.dao.WarnsDao">
+
+    <select id="findList" parameterType="com.clock.api.dto.WarnsDTO" resultType="com.clock.api.dto.WarnsDTO">
+        select
+        warns.*,
+        users.name,
+        users.avatar,
+        users.phone,
+        users.email
+        from warns warns
+        left join users users on warns.user_id = users.id
+        <where>
+            <if test="id != null and id != ''">and warns.id = #{id}</if>
+            <if test="userId != null and userId != ''">and warns.user_id = #{userId}</if>
+            <if test="logTime != null and logTime != ''">and warns.log_time = #{logTime}</if>
+            <if test="status != null and status != ''">and warns.status = #{status}</if>
+            <if test="createTime != null and createTime != ''">and warns.create_time = #{createTime}</if>
+            <if test="name != null and name != ''">and users.name like concat('%',#{name},'%')</if>
+            <if test="avatar != null and avatar != ''">and users.avatar = #{avatar}</if>
+            <if test="phone != null and phone != ''">and users.phone like concat('%',#{phone},'%')</if>
+        </where>
+        order by warns.log_time asc
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.clock.api.dto.WarnsDTO" resultType="java.lang.Integer">
+        select count(*) from warns warns
+        left join users users on warns.user_id = users.id
+        <where>
+            <if test="id != null and id != ''">and warns.id = #{id}</if>
+            <if test="userId != null and userId != ''">and warns.user_id = #{userId}</if>
+            <if test="logTime != null and logTime != ''">and warns.log_time = #{logTime}</if>
+            <if test="status != null and status != ''">and warns.status = #{status}</if>
+            <if test="createTime != null and createTime != ''">and warns.create_time = #{createTime}</if>
+            <if test="name != null and name != ''">and users.name like concat('%',#{name},'%')</if>
+            <if test="avatar != null and avatar != ''">and users.avatar = #{avatar}</if>
+            <if test="phone != null and phone != ''">and users.phone like concat('%',#{phone},'%')</if>
+        </where>
+    </select>
+
+</mapper>
