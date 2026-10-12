@@ -20,7 +20,7 @@
 | 用户   | 用户端     |
 
 
-![功能模块图](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/azhou_promotion/img/module_structure/func_module_f47c083434dd4b259b08901124f5a795.png)
+![功能模块图](docs/images/01-func-module.png)
 
 
 ## 三、技术栈说明
@@ -48,19 +48,19 @@
 
 登录页：输入账号密码，登录健康打卡小程序后台
 
-![登录页：输入账号密码，登录健康打卡小程序后台](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/22598165-e843-4a76-87dd-835df7866288.png)
+![登录页：输入账号密码，登录健康打卡小程序后台](docs/images/02-deng-lu.png)
 
 用户管理页：管理员查看并管理系统内的用户信息
 
-![用户管理页：管理员查看并管理系统内的用户信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/a0a439a1-7790-4206-8fd7-9b30893d2b69.png)
+![用户管理页：管理员查看并管理系统内的用户信息](docs/images/03-yong-hu-guan-li.png)
 
 健康记录管理页：管理员查看并管理用户的健康打卡记录
 
-![健康记录管理页：管理员查看并管理用户的健康打卡记录](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/6b3184b0-11ef-4711-8ce6-93bfce9f43ea.png)
+![健康记录管理页：管理员查看并管理用户的健康打卡记录](docs/images/04-jian-kang-ji-lu-guan-li.png)
 
 提醒管理页：管理员查看并管理用户的打卡提醒信息
 
-![提醒管理页：管理员查看并管理用户的打卡提醒信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/43585623-28d3-4f4c-8062-320e30600f9c.png)
+![提醒管理页：管理员查看并管理用户的打卡提醒信息](docs/images/05-ti-xing-guan-li.png)
 
 
 ###### 用户端
@@ -79,47 +79,47 @@
 
 注册页：填写信息完成健康打卡小程序账号注册
 
-![注册页：填写信息完成健康打卡小程序账号注册](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/a889f796-37ff-4bf0-851a-44ffbf04d540.png)
+![注册页：填写信息完成健康打卡小程序账号注册](docs/images/06-zhu-ce.png)
 
 登录注册页：展示健康打卡小程序的邮箱验证码
 
-![登录注册页：展示健康打卡小程序的邮箱验证码](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/4cb6de68-319f-42f2-87b4-4f9ebdce92de.jpg)
+![登录注册页：展示健康打卡小程序的邮箱验证码](docs/images/07-deng-lu-zhu-ce.png)
 
 登录页：输入账号密码，登录健康打卡小程序
 
-![登录页：输入账号密码，登录健康打卡小程序](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/7b49c706-7c56-4909-8f33-6eb4007eca1e.png)
+![登录页：输入账号密码，登录健康打卡小程序](docs/images/08-deng-lu.png)
 
 找回密码页：通过邮箱验证码找回并修改账户密码
 
-![找回密码页：通过邮箱验证码找回并修改账户密码](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/dbb737a3-f66a-449b-8fea-bb819cfbaa78.png)
+![找回密码页：通过邮箱验证码找回并修改账户密码](docs/images/09-zhao-hui-mi-ma.png)
 
 修改密码页：填写旧密码新密码，修改账号登录密码
 
-![修改密码页：填写旧密码新密码，修改账号登录密码](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/fac5b7b4-3e7b-450f-8cb2-3d4dc6390a60.png)
+![修改密码页：填写旧密码新密码，修改账号登录密码](docs/images/10-xiu-gai-mi-ma.png)
 
 个人中心页：展示用户个人中心，提供账号相关操作入口
 
-![个人中心页：展示用户个人中心，提供账号相关操作入口](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/427a1491-90f3-4ae8-8e88-9734b9ce617f.png)
+![个人中心页：展示用户个人中心，提供账号相关操作入口](docs/images/11-ge-ren-zhong-xin.png)
 
 个人信息修改页：用户修改个人基本信息，确认后提交修改
 
-![个人信息修改页：用户修改个人基本信息，确认后提交修改](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/37a1e717-d204-41c1-8472-40d9215c9e53.png)
+![个人信息修改页：用户修改个人基本信息，确认后提交修改](docs/images/12-ge-ren-xin-xi-xiu-gai.png)
 
 健康打卡页：填写每日健康信息，完成健康打卡
 
-![健康打卡页：填写每日健康信息，完成健康打卡](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/7e2d05f6-33a8-4889-81b8-53d3df9d8784.png)
+![健康打卡页：填写每日健康信息，完成健康打卡](docs/images/13-jian-kang-da-ka.png)
 
 打卡记录列表页：查看个人的历史健康打卡记录
 
-![打卡记录列表页：查看个人的历史健康打卡记录](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/0293388b-5ed8-4585-8c5a-fe436220d3c5.png)
+![打卡记录列表页：查看个人的历史健康打卡记录](docs/images/14-da-ka-ji-lu-lie-biao.png)
 
 消息提醒页：收到系统发来的每日健康打卡提醒
 
-![消息提醒页：收到系统发来的每日健康打卡提醒](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/3c32df3e-4bdd-47c0-8c72-4363db86d98b.jpg)
+![消息提醒页：收到系统发来的每日健康打卡提醒](docs/images/15-xiao-xi-ti-xing.png)
 
 提醒列表页：展示已设置的打卡提醒，可添加新提醒
 
-![提醒列表页：展示已设置的打卡提醒，可添加新提醒](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-05-08/ce7cf275-9e64-4864-8bad-ed2747de4b1b.png)
+![提醒列表页：展示已设置的打卡提醒，可添加新提醒](docs/images/16-ti-xing-lie-biao.png)
 
 
 ## 五、主要业务流程
